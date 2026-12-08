@@ -1,16 +1,27 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "doctorcompass",
+  "title": "Doctor Compass",
+  "description": "Choose a province or territory to find the official route to primary care. Check a physician separately with the regulator that covers the practice.",
+  "category": "places",
+  "tags": [
+    "doctor",
+    "family",
+    "physician",
+    "registration",
+    "licences",
+    "primary",
+    "care",
+    "waitlist",
+    "nurse",
+    "practitioner"
+  ],
+  "icon": "hand-heart",
+  "url": "/doctorcompass/",
+  "source": "https://github.com/jsdyer/doctorcompass",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Reviewed provincial and territorial links open official care services and professional registers."
   }
 }
